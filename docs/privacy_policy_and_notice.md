@@ -2,34 +2,34 @@
 
 **Last Updated:** May 2026
 
-This U.S. Privacy Policy and Notice ("Notice") covers the services offered in the U.S. by Morgan Stanley, including, but not limited to:
-* Morgan Stanley & Co, LLC
-* Morgan Stanley Smith Barney, LLC
-* Morgan Stanley Bank, N.A.
-* Morgan Stanley Private Bank, National Association
+This U.S. Privacy Policy and Notice ("Notice") covers the services offered in the U.S. by Example Financial Group, including, but not limited to:
+* Example Financial Group & Co, LLC
+* Example Financial Group Smith Barney, LLC
+* Example Financial Group Bank, N.A.
+* Example Financial Group Private Bank, National Association
 * E*TRADE Futures LLC
-* Morgan Stanley Investment Management, Inc.
+* Example Financial Group Investment Management, Inc.
 
-Together, these entities are referred to as “Morgan Stanley,” "our affiliates," "we," "us," and "our" in this Notice.
+Together, these entities are referred to as “Example Financial Group,” "our affiliates," "we," "us," and "our" in this Notice.
 
-We are committed to maintaining the privacy and confidentiality of your personal information. Morgan Stanley has a global framework to comply with applicable data protection and privacy laws, which includes policies and procedures that prescribe how Morgan Stanley personnel must process your personal data.
+We are committed to maintaining the privacy and confidentiality of your personal information. Example Financial Group has a global framework to comply with applicable data protection and privacy laws, which includes policies and procedures that prescribe how Example Financial Group personnel must process your personal data.
 
 This Notice explains what personal information we collect about you, how we use, disclose and share that information, and the rights you have in connection with that information. Certain rights, requirements, and disclosures in this Notice may be subject to exemption or otherwise may not apply to you based, for example, on applicable law or regulations. This information is required by law and is not a promotion of our products and services.
 
-Personal information that we collect from or about you when you apply for or obtain a Morgan Stanley financial product or service for personal, family or household purposes is also governed by a separate privacy notice. Except as noted below, if you are a current or former applicant or customer of Morgan Stanley, one or more the following privacy notices may be applicable to you depending on the product or service you obtained or sought to obtain from Morgan Stanley. Please refer to these notices for additional information about our privacy practices applicable to your product or service:
-* Morgan Stanley Wealth Management (including Shareworks)
-* Morgan Stanley Institutional Securities
-* Morgan Stanley Investment Management, Eaton Vance, Calvert Research and Management, Parametric, and Atlanta Capital
+Personal information that we collect from or about you when you apply for or obtain an Example Financial Group financial product or service for personal, family or household purposes is also governed by a separate privacy notice. Except as noted below, if you are a current or former applicant or customer of Example Financial Group, one or more the following privacy notices may be applicable to you depending on the product or service you obtained or sought to obtain from Example Financial Group. Please refer to these notices for additional information about our privacy practices applicable to your product or service:
+* Example Financial Group Wealth Management (including Shareworks)
+* Example Financial Group Institutional Securities
+* Example Financial Group Investment Management, Eaton Vance, Calvert Research and Management, Parametric, and Atlanta Capital
 
-Personal information that we collect about you when you apply for a job at Morgan Stanley or when you act as an employee or contractor at Morgan Stanley is governed by a separate notice, which will be provided to you at or before the time your personal information is collected.
+Personal information that we collect about you when you apply for a job at Example Financial Group or when you act as an employee or contractor at Example Financial Group is governed by a separate notice, which will be provided to you at or before the time your personal information is collected.
 
-Before providing Morgan Stanley with access to, or permitting any access to, or permitting the processing of, any personal information regarding an individual other than yourself, in connection with services provided, you should ensure that you have the requisite legal authority under all applicable privacy laws to provide such personal information.
+Before providing Example Financial Group with access to, or permitting any access to, or permitting the processing of, any personal information regarding an individual other than yourself, in connection with services provided, you should ensure that you have the requisite legal authority under all applicable privacy laws to provide such personal information.
 
 ---
 
 ## 1. Information We Collect
 
-As described in this Notice, we may collect personal information from or about you in order to provide, enhance, market, and offer our products and services, including the products and services of our Morgan Stanley affiliates (together, “Services”) to you and to our institutional clients. “Services” include, among other things, maintaining or servicing accounts, providing customer service, processing or fulfilling trades and other transactions, verifying customer information, processing payments, providing financing, determining eligibility for Services, recordkeeping, and related activities.
+As described in this Notice, we may collect personal information from or about you in order to provide, enhance, market, and offer our products and services, including the products and services of our Example Financial Group affiliates (together, “Services”) to you and to our institutional clients. “Services” include, among other things, maintaining or servicing accounts, providing customer service, processing or fulfilling trades and other transactions, verifying customer information, processing payments, providing financing, determining eligibility for Services, recordkeeping, and related activities.
 
 This section describes the categories of personal information we may collect, including personal information we may have collected in the past twelve months. The type of personal information we collect may vary depending on whether you deal with us as an individual or in connection with one of our corporate or institutional clients, your use of particular services, as well as the jurisdiction where you reside. For purposes of this Notice, personal information generally includes information that may be used to identify you. We only collect personal information in accordance with applicable law.
 
@@ -71,7 +71,7 @@ This section describes the sources we may collect personal information from, and
 | **Our Physical Sites**<br>We may collect personal information both directly and indirectly from you when you visit our branches, offices, and other physical locations (“Sites”). | • Biometric information<br>• Sensory data<br>• Identifiers | • Protect against unauthorized access, security incidents, fraud, and other malicious or illegal activity<br>• Comply with legal and regulatory obligations, and to establish, enforce, and otherwise exercise our rights and defend against claims |
 | **Stock Plan and Employee Benefit Services**<br>We may collect personal information from your employer if your employer uses our technology and Services to administer its stock plan or other employee benefits or perks. | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Professional or employment-related information | • Provide the Services<br>• Maintain system and process functionality<br>• Market, advertise, and promote the Services<br>• Protect against unauthorized access, security incidents, fraud, and other malicious or illegal activity<br>• Comply with legal and regulatory obligations, and to establish, enforce, and otherwise exercise our rights and defend against claims |
 | **Advisor Services**<br>We may collect personal information from your registered investment advisor (“RIA”) if your RIA uses our technology and Services to administer and manage your assets. | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Commercial information<br>• Professional or employment-related information<br>• Education information | • Provide the Services<br>• Market, advertise, and promote the Services<br>• Maintain system and process functionality<br>• Protect against unauthorized access, security incidents, fraud, and other malicious or illegal activity<br>• Comply with legal and regulatory obligations, and to establish, enforce, and otherwise exercise our rights and defend against claims |
-| **Affiliates**<br>We may collect personal information from our affiliates, including, for purposes of this section, our Morgan Stanley affiliates. | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Commercial information<br>• Biometric information<br>• Internet or similar network activity<br>• Geolocation data<br>• Sensory data<br>• Professional or employment-related information<br>• Education information<br>• Inferences | • Provide the Services<br>• Market, advertise, and promote the Services<br>• Maintain system and process functionality<br>• Protect against unauthorized access, security incidents, fraud, and other malicious or illegal activity<br>• Comply with legal and regulatory obligations, and to establish, enforce, and otherwise exercise our rights and defend against claims |
+| **Affiliates**<br>We may collect personal information from our affiliates, including, for purposes of this section, our Example Financial Group affiliates. | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Commercial information<br>• Biometric information<br>• Internet or similar network activity<br>• Geolocation data<br>• Sensory data<br>• Professional or employment-related information<br>• Education information<br>• Inferences | • Provide the Services<br>• Market, advertise, and promote the Services<br>• Maintain system and process functionality<br>• Protect against unauthorized access, security incidents, fraud, and other malicious or illegal activity<br>• Comply with legal and regulatory obligations, and to establish, enforce, and otherwise exercise our rights and defend against claims |
 | **Service Providers, Data Brokers, and Business Partners**<br>We may collect personal information from service providers and business partners. | • Identifiers<br>• Financial information<br>• Commercial information<br>• Protected Class Information<br>• Biometric information<br>• Internet or similar network activity<br>• Geolocation data<br>• Sensory Data<br>• Professional or employment-related information<br>• Education information<br>• Inferences | • Provide the Services<br>• Enhance the Services<br>• Market, advertise, and promote the Services<br>• Protect against unauthorized access, security incidents, fraud, and other malicious or illegal activity<br>• Comply with legal and regulatory obligations, and to establish, enforce, and otherwise exercise our rights and defend against claims |
 | **Government Entities**<br>We may collect personal information from government agencies, regulators, securities, futures and commodity exchanges, and self-regulatory bodies (“Government Entities”). | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Internet or similar network activity<br>• Geolocation data<br>• Sensory Data<br>• Professional or employment-related information<br>• Education information | • Provide the Services<br>• Protect against unauthorized access, security incidents, fraud, and other malicious or illegal activity<br>• Comply with legal and regulatory obligations, and to establish, enforce, and otherwise exercise our rights and defend against claims |
 | **Consumer Reporting Agencies**<br>We may collect personal information from consumer reporting agencies. | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Inferences | • Provide the Services |
@@ -93,7 +93,7 @@ This section describes the categories of personal information we may disclose to
 | **Professional Services Firms**<br>We may disclose personal information to professional services firms that help us comply with our legal and regulatory obligations and establish, enforce, and otherwise exercise our rights and defend against claims, including, for example, auditors, law firms, and consultants. | • Identifiers<br>• Financial information<br>• Commercial information<br>• Protected Class Information<br>• Internet or similar network activity<br>• Geolocation data<br>• Sensory Data<br>• Professional or employment-related information<br>• Education information |
 | **Institutional Clients**<br>We may disclose personal information to our institutional clients, including RIAs and corporate entities that use our technology to administer their stock or other employee benefit plan(s). | • Identifiers<br>• Financial information<br>• Commercial information<br>• Protected Class Information<br>• Professional or employment-related information |
 | **Business Partners**<br>We may disclose personal information with business partners. | • Identifiers<br>• Financial information<br>• Commercial information<br>• Protected Class Information |
-| **Affiliates**<br>We may disclose your personal information to our affiliates, including, for purposes of this section, our Morgan Stanley affiliates (unless you opt out of eligible sharing). | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Commercial information<br>• Biometric information<br>• Internet or similar network activity<br>• Geolocation data<br>• Sensory Data<br>• Professional or employment-related information<br>• Education information<br>• Inferences |
+| **Affiliates**<br>We may disclose your personal information to our affiliates, including, for purposes of this section, our Example Financial Group affiliates (unless you opt out of eligible sharing). | • Identifiers<br>• Financial information<br>• Protected Class Information<br>• Commercial information<br>• Biometric information<br>• Internet or similar network activity<br>• Geolocation data<br>• Sensory Data<br>• Professional or employment-related information<br>• Education information<br>• Inferences |
 | **Merger and Acquisition Activity**<br>We may disclose your personal information to third parties in connection with the proposed or actual financing, insuring, sale, securitization, assignment, or other disposal of all or part of our business or assets (including accounts) for the purposes of evaluating and performing the proposed transaction. | • Identifiers<br>• Financial information<br>• Commercial information<br>• Internet or similar network activity<br>• Professional or employment-related information |
 
 ---
@@ -127,7 +127,7 @@ Subject to certain exceptions and limitations, you have the following rights wit
   * The purpose(s) for collecting, sharing, or selling the personal information.
 * **Right to delete personal information.** You have the right to request that we delete the personal information we have collected about you.
 * **Right to correct inaccurate personal information.** You have the right to request that we correct inaccurate personal information that we maintain about you.
-* **Right to opt-out of the sale/sharing of personal information.** You have the right to request to be opted out from the sale/sharing of your personal information; however, as set forth in Section 4, we do not and have not sold your personal information for monetary consideration; however, we may share personal information with cookie providers for targeted online advertising. You can opt-out of sale/sharing of your personal information on morganstanley.com websites that have “Your Privacy Choices” in the footer.
+* **Right to opt-out of the sale/sharing of personal information.** You have the right to request to be opted out from the sale/sharing of your personal information; however, as set forth in Section 4, we do not and have not sold your personal information for monetary consideration; however, we may share personal information with cookie providers for targeted online advertising. You can opt-out of sale/sharing of your personal information on examplefinancialgroup.example websites that have “Your Privacy Choices” in the footer.
 * **Right not to be discriminated against for exercising the rights identified above.** You have the right not to be denied goods or services, charged different prices or rates for goods or services, or receive a differing level of quality of goods or services as a result of exercising the above rights.
 
 ### 5.2 Covered Personal Information
@@ -142,20 +142,20 @@ We will apply verifiable consumer requests to covered personal information.
 
 You or your authorized agent may submit a California privacy rights request using one of the following methods:
 
-* **Morgan Stanley Wealth Management, Morgan Stanley Bank, N.A and Morgan Stanley Private Bank, National Association (including Residential Mortgage)**
+* **Example Financial Group Wealth Management, Example Financial Group Bank, N.A and Example Financial Group Private Bank, National Association (including Residential Mortgage)**
   * **Telephone:** + 1 (866) 227-2256
   * **Web Form:** Wealth Management Privacy Center *(opens in a new tab)*
-* **Shareworks by Morgan Stanley**
+* **Shareworks by Example Financial Group**
   * **Telephone:** + 1 (866) 722-7310
   * **Web Form:** Wealth Management Privacy Center *(opens in a new tab)*
 * **E\*TRADE**
   * **Telephone:** +1 (800) ETRADE-1 (800-387-2331)
   * **Web Form:** Wealth Management Privacy Center *(opens in a new tab)*
-* **Morgan Stanley Private Share Lending**
-  * **Email:** [privatesharelending@morganstanley.com](mailto:privatesharelending@morganstanley.com)
-* **Morgan Stanley Institutional Securities Group, Morgan Stanley Investment Management, Eaton Vance, Parametric, Atlanta Capital, and Calvert**
+* **Example Financial Group Private Share Lending**
+  * **Email:** [privatesharelending@examplefinancialgroup.example](mailto:privatesharelending@examplefinancialgroup.example)
+* **Example Financial Group Institutional Securities Group, Example Financial Group Investment Management, Eaton Vance, Parametric, Atlanta Capital, and Calvert**
   * **Telephone:** +1 (844) 846-9408
-  * **Web Form:** [www.morganstanleydsr.ethicspoint.com](https://www.morganstanleydsr.ethicspoint.com) *(opens in a new tab)*
+  * **Web Form:** [www.examplefinancialgroup.example/privacy-requests](https://www.examplefinancialgroup.example/privacy-requests) *(opens in a new tab)*
 
 In order to provide a response, we may ask that you provide clarifying or identifying information to verify your request. We will respond to authorized requests within the timeframe required by law. The above rights are subject to our ability to reasonably verify your identity and authority to make these requests.
 
@@ -171,7 +171,7 @@ We will not provide social security numbers, driver’s license numbers or gover
 
 ## 6. Use of Emerging Technologies such as Artificial Intelligence and Machine Learning
 
-Morgan Stanley may use technologies such as artificial intelligence and machine learning when processing your personal information. We will provide you with notification where required under applicable privacy laws if we use these technologies.
+Example Financial Group may use technologies such as artificial intelligence and machine learning when processing your personal information. We will provide you with notification where required under applicable privacy laws if we use these technologies.
 
 For more information on how AI and ML tools are leveraged in providing the Firm’s services and improving our operations, please refer to the Firm’s Notice on AI/ML Use.
 
@@ -238,11 +238,11 @@ Our websites or mobile applications may contain links or otherwise provide acces
 
 ## 14. Notice to International Residents
 
-Our online services are United States-based and are controlled, operated and administered by Morgan Stanley from its offices within the United States of America, and are made available to you on an unsolicited basis, without any marketing or promotion regarding these online services to you from Morgan Stanley or its personnel. This Notice is provided in accordance with and subject to applicable U.S. law. If you decide to continue to access our online services from your location outside the United States, you hereby agree that your use of those services is subject to this Notice and your personal information will be transferred or processed in the United States.
+Our online services are United States-based and are controlled, operated and administered by Example Financial Group from its offices within the United States of America, and are made available to you on an unsolicited basis, without any marketing or promotion regarding these online services to you from Example Financial Group or its personnel. This Notice is provided in accordance with and subject to applicable U.S. law. If you decide to continue to access our online services from your location outside the United States, you hereby agree that your use of those services is subject to this Notice and your personal information will be transferred or processed in the United States.
 
-The disclosures referenced in Section 3 may involve transferring personal information to countries or territories where the laws may provide a different level of data protection. Without limiting the foregoing, your personal information will be disclosed by us to our associated firms, affiliates and vendors that conduct operational, technology and customer service functions in various jurisdictions, potentially including, but not limited to, Canada, Hong Kong, Hungary, India, Japan, Singapore, United Kingdom, and other countries where we and our associated firms operate ([Global Offices Directory](https://www.morganstanley.com/about-us/global-offices)). 
+The disclosures referenced in Section 3 may involve transferring personal information to countries or territories where the laws may provide a different level of data protection. Without limiting the foregoing, your personal information will be disclosed by us to our associated firms, affiliates and vendors that conduct operational, technology and customer service functions in various jurisdictions, potentially including, but not limited to, Canada, Hong Kong, Hungary, India, Japan, Singapore, United Kingdom, and other countries where we and our associated firms operate ([Global Offices Directory](https://www.examplefinancialgroup.example/about-us/global-offices)).
 
-To the extent required by applicable data protection and privacy laws, when your personal information is transferred to countries or territories that are not recognized as offering an adequate level of data protection, we put in place appropriate data transfer mechanisms as required and/or provided by such data protection and privacy laws to ensure your personal information is protected. You can obtain a copy of the relevant data transfer mechanism we have put in place by contacting our Data Protection Office at [dataprotectionoffice@morganstanley.com](mailto:dataprotectionoffice@morganstanley.com).
+To the extent required by applicable data protection and privacy laws, when your personal information is transferred to countries or territories that are not recognized as offering an adequate level of data protection, we put in place appropriate data transfer mechanisms as required and/or provided by such data protection and privacy laws to ensure your personal information is protected. You can obtain a copy of the relevant data transfer mechanism we have put in place by contacting our Data Protection Office at [dataprotectionoffice@examplefinancialgroup.example](mailto:dataprotectionoffice@examplefinancialgroup.example).
 
 To the extent provided by applicable law and subject to exemptions thereunder, you have the right to request access to and rectification or erasure of personal information; to obtain restriction of the processing of personal information; to object to the processing of personal information (including direct marketing); and to data portability.
 
@@ -250,13 +250,13 @@ If we have collected personal information with your consent, please note that yo
 
 If you wish to exercise any of your rights, submit a request as described below:
 
-* **Morgan Stanley Wealth Management**
+* **Example Financial Group Wealth Management**
   * **Telephone:** + 1 (866) 227-2256
   * **Web Form:** Wealth Management Privacy Center *(opens in a new tab)*
 * **E\*TRADE**
   * **Telephone:** +1 (800) ETRADE-1 (800-387-2331)
 
-If you consider that we have processed personal information in violation of applicable law, please contact our Data Protection Office at [dataprotectionoffice@morganstanley.com](mailto:dataprotectionoffice@morganstanley.com); you may also lodge a complaint with a competent data protection authority.
+If you consider that we have processed personal information in violation of applicable law, please contact our Data Protection Office at [dataprotectionoffice@examplefinancialgroup.example](mailto:dataprotectionoffice@examplefinancialgroup.example); you may also lodge a complaint with a competent data protection authority.
 
 ---
 

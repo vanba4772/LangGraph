@@ -1,4 +1,4 @@
-# Morgan Stanley Internal Memorandum: Strategic Reinvestment & Workforce Management Action
+# Example Financial Group Internal Memorandum: Strategic Reinvestment & Workforce Management Action
 **Date:** March 18, 2026  
 **From:** Office of the Chief Operating Officer & Human Resources  
 **To:** Managing Directors, Business Unit Heads, and Regional Operating Officers  
@@ -7,7 +7,7 @@
 ---
 
 ## 1. Context and Strategic Rationale
-During the first quarter of 2026, Morgan Stanley initiated a global workforce management action designed to flatten management hierarchies, streamline operational overhead, and create expense capacity for strategic reinvestment into core institutional and digital wealth platforms.
+During the first quarter of 2026, Example Financial Group initiated a global workforce management action designed to flatten management hierarchies, streamline operational overhead, and create expense capacity for strategic reinvestment into core institutional and digital wealth platforms.
 
 This initiative is an efficiency and operational refinement effort rather than a strategic exit from any business line or geographic market. The action impacted approximately 2.0% of the Firm's global workforce (~1,600 positions), with the majority of role reductions taking place across the Americas.
 
@@ -39,5 +39,5 @@ As accounted for under Compensation and Benefits expense in the Consolidated Sta
 
 Departing personnel and supervising managers are reminded of binding data security obligations:
 1. **Access Revocation:** All system credentials, VPN profiles, and remote cryptographic tokens are revoked effective at close of business on the employee's formal separation date.
-2. **Employee Data Retention:** In accordance with the Morgan Stanley Employee & Contractor Privacy Notice (and distinct from retail consumer disclosures under the U.S. Privacy Policy and Notice), personnel records, payroll records, and performance review documentation will be retained in accordance with federal and state statutory timelines (typically 7 years).
-3. **Institutional Inquiries:** Former employees or enterprise clients requiring official verification or data rights inquiries regarding internal personnel files must direct correspondence through `dataprotectionoffice@morganstanley.com`.
+2. **Employee Data Retention:** In accordance with the Example Financial Group Employee & Contractor Privacy Notice (and distinct from retail consumer disclosures under the U.S. Privacy Policy and Notice), personnel records, payroll records, and performance review documentation will be retained in accordance with federal and state statutory timelines (typically 7 years).
+3. **Institutional Inquiries:** Former employees or enterprise clients requiring official verification or data rights inquiries regarding internal personnel files must direct correspondence through `dataprotectionoffice@examplefinancialgroup.example`.

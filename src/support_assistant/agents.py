@@ -80,7 +80,7 @@ def _extract_sections(document: Path, query: str) -> list[Evidence]:
         heading = lines[0].lstrip("# ").strip() if lines else "Document"
         block_terms = set(re.findall(r"[a-z0-9]+", block.lower()))
         score = len(query_terms & block_terms)
-        if heading.lower() in {"document", "morgan stanley"}:
+        if heading.lower() in {"document", "example financial group"}:
             score -= 1
         scored.append((score, heading, block[:5000]))
 

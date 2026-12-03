@@ -32,7 +32,7 @@ Return JSON only, in this format:
 SPECIALISTS: dict[SpecialistName, SpecialistConfig] = {
     "earnings": SpecialistConfig(
         document="2q_2026_earnings_report.md",
-        title="Morgan Stanley Second Quarter 2026 Earnings Results",
+        title="Example Financial Group Second Quarter 2026 Earnings Results",
         scope=(
             "net revenues, net income, EPS, ROE/ROTCE, segment results, expense "
             "efficiency ratios, capital ratios, buybacks, dividends, and the "
@@ -61,7 +61,7 @@ SPECIALISTS: dict[SpecialistName, SpecialistConfig] = {
     "workforce": SpecialistConfig(
         document="global_workforce_restructuring_memo_mar2026.md",
         title=(
-            "Morgan Stanley Internal Memorandum: Strategic Reinvestment "
+            "Example Financial Group Internal Memorandum: Strategic Reinvestment "
             "& Workforce Management Action"
         ),
         scope=(
@@ -77,7 +77,7 @@ SPECIALISTS: dict[SpecialistName, SpecialistConfig] = {
     ),
     "ai_governance": SpecialistConfig(
         document="ai_governance_and_technology_brief_2026.md",
-        title=("Morgan Stanley Global Technology & Emerging Technologies Policy Brief"),
+        title=("Example Financial Group Global Technology & Emerging Technologies Policy Brief"),
         scope=(
             "AI/ML/GenAI infrastructure, cloud regions, Standard Contractual "
             "Clauses, cross-border transfers, model-training restrictions, and "

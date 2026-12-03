@@ -1,4 +1,4 @@
-# Morgan Stanley Global Technology & Emerging Technologies Policy Brief
+# Example Financial Group Global Technology & Emerging Technologies Policy Brief
 **Document Reference:** POL-ENG-AI-2026-V2  
 **Publication Date:** June 10, 2026  
 **Oversight Entity:** Global Technology Risk & Governance Committee; Data Protection Office  
@@ -7,7 +7,7 @@
 ---
 
 ## 1. Overview & Scope
-As outlined in Morgan Stanley's public disclosures and Section 6 of the U.S. Privacy Policy and Notice, the Firm leverages advanced automated computational systems, Machine Learning (ML), Natural Language Processing (NLP), and Generative Artificial Intelligence (GenAI) to drive operational leverage and optimize execution across its three core reporting segments: Institutional Securities, Wealth Management, and Investment Management.
+As outlined in Example Financial Group's public disclosures and Section 6 of the U.S. Privacy Policy and Notice, the Firm leverages advanced automated computational systems, Machine Learning (ML), Natural Language Processing (NLP), and Generative Artificial Intelligence (GenAI) to drive operational leverage and optimize execution across its three core reporting segments: Institutional Securities, Wealth Management, and Investment Management.
 
 This technical policy document sets binding standards for model ingestion, training boundaries, compute residency, and cross-border inference pipelines.
 
@@ -22,8 +22,8 @@ All production training, fine-tuning, and inference pipelines containing or proc
 
 ### 2.2 Cross-Border Data Ingestion and Telemetry
 In accordance with Section 10 and Section 14 of the U.S. Privacy Policy and Notice, client communications and telemetry originating outside the United States may be transferred to and processed within the United States for computational execution, analytical modeling, and system monitoring.
-* All international data transfers to U.S.-hosted AI inference engines require execution of Standard Contractual Clauses (SCCs) and approval from the Data Protection Office (`dataprotectionoffice@morganstanley.com`).
-* Institutional clients and corporate plan administrators may audit cross-border transfer logs by submitting a formal request via the institutional ethics reporting desk (`www.morganstanleyethicspoint.com`).
+* All international data transfers to U.S.-hosted AI inference engines require execution of Standard Contractual Clauses (SCCs) and approval from the Data Protection Office (`dataprotectionoffice@examplefinancialgroup.example`).
+* Institutional clients and corporate plan administrators may audit cross-border transfer logs by submitting a formal request via the institutional ethics reporting desk (`www.examplefinancialgroup.example/ethics`).
 
 ---
 

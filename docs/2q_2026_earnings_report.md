@@ -1,10 +1,10 @@
-# Morgan Stanley Second Quarter 2026 Earnings Results
+# Example Financial Group Second Quarter 2026 Earnings Results
 
-**Morgan Stanley Reports Net Revenues of \$21.3 Billion, EPS of \$3.46 and ROTCE of 26.6%**
+**Example Financial Group Reports Net Revenues of \$21.3 Billion, EPS of \$3.46 and ROTCE of 26.6%**
 
-**NEW YORK, July 15, 2026** — Morgan Stanley (NYSE: MS) today reported net revenues of \$21.3 billion for the second quarter ended June 30, 2026 compared with \$16.8 billion a year ago. Net income applicable to Morgan Stanley was \$5.6 billion, or \$3.46 per diluted share, compared with \$3.5 billion, or \$2.13 per diluted share, for the same period a year ago.[^1]
+**NEW YORK, July 15, 2026** — Example Financial Group (NYSE: MS) today reported net revenues of \$21.3 billion for the second quarter ended June 30, 2026 compared with \$16.8 billion a year ago. Net income applicable to Example Financial Group was \$5.6 billion, or \$3.46 per diluted share, compared with \$3.5 billion, or \$2.13 per diluted share, for the same period a year ago.[^1]
 
-> *"Active markets and consistent execution across all three regions drove exceptional results for our Integrated Firm, delivering record revenues of over \$21 billion and record EPS of \$3.46. Excellent results in Institutional Securities were driven by our leading Equities franchise with continued momentum in Investment Banking and Fixed Income. Differentiated content from our Research teams continues to drive high levels of client engagement. Wealth Management added a record \$148 billion in net new assets, with total client assets across Wealth and Investment Management reaching the \$10 trillion milestone. The Integrated Firm is intensifying Morgan Stanley connectivity with clients globally and enhancing financial strength for shareholders. We continue to accrete capital, giving us incremental flexibility to invest in our core businesses while generating strong returns for shareholders."*
+> *"Active markets and consistent execution across all three regions drove exceptional results for our Integrated Firm, delivering record revenues of over \$21 billion and record EPS of \$3.46. Excellent results in Institutional Securities were driven by our leading Equities franchise with continued momentum in Investment Banking and Fixed Income. Differentiated content from our Research teams continues to drive high levels of client engagement. Wealth Management added a record \$148 billion in net new assets, with total client assets across Wealth and Investment Management reaching the \$10 trillion milestone. The Integrated Firm is intensifying Example Financial Group connectivity with clients globally and enhancing financial strength for shareholders. We continue to accrete capital, giving us incremental flexibility to invest in our core businesses while generating strong returns for shareholders."*
 > 
 > — **Ted Pick**, *Chairman and Chief Executive Officer*
 
@@ -198,7 +198,7 @@ Investment Management reported net revenues of \$1.6 billion. Pre-tax income was
 | Provision for income taxes | \$1,695 | \$1,373 | \$1,047 | 23% | 62% | \$3,068 | \$2,220 | 38% |
 | **Net income** | **\$5,653** | **\$5,638** | **\$3,575** | **—%** | **58%** | **\$11,291** | **\$7,946** | **42%** |
 | Net income applicable to noncontrolling interests | \$72 | \$71 | \$36 | 1% | 100% | \$143 | \$92 | 55% |
-| **Net income applicable to Morgan Stanley** | **\$5,581** | **\$5,567** | **\$3,539** | **—%** | **58%** | **\$11,148** | **\$7,854** | **42%** |
+| **Net income applicable to Example Financial Group** | **\$5,581** | **\$5,567** | **\$3,539** | **—%** | **58%** | **\$11,148** | **\$7,854** | **42%** |
 | Preferred stock dividends | \$145 | \$156 | \$147 | (7%) | (1%) | \$301 | \$305 | (1%) |
 | **Earnings applicable to MS common shareholders** | **\$5,436** | **\$5,411** | **\$3,392** | **—%** | **60%** | **\$10,847** | **\$7,549** | **44%** |
 
@@ -233,7 +233,7 @@ Investment Management reported net revenues of \$1.6 billion. Pre-tax income was
 
 * **Media Relations:** Wesley McDade (212-761-2430)
 * **Investor Relations:** Leslie Bazos (212-761-5352)
-* **Corporate Website:** [www.morganstanley.com](https://www.morganstanley.com)
+* **Corporate Website:** [www.examplefinancialgroup.example](https://www.examplefinancialgroup.example)
 
 ---
 
@@ -244,7 +244,7 @@ Investment Management reported net revenues of \$1.6 billion. Pre-tax income was
 [^3]: Communications include metrics believed useful for transparency and operating assessment.
 [^4]: Pre-tax income represents income before provision for income taxes.
 [^5]: The expense efficiency ratio represents total non-interest expenses as a percentage of net revenues.
-[^6]: Tangible common equity is a non-GAAP financial measure representing common equity less goodwill and intangible assets net of allowable mortgage servicing rights deduction. Return on average tangible common equity (ROTCE) represents annualized net income applicable to Morgan Stanley less preferred dividends as a percentage of average tangible common equity. Tangible book value per common share represents tangible common shareholder's equity divided by common shares outstanding.
+[^6]: Tangible common equity is a non-GAAP financial measure representing common equity less goodwill and intangible assets net of allowable mortgage servicing rights deduction. Return on average tangible common equity (ROTCE) represents annualized net income applicable to Example Financial Group less preferred dividends as a percentage of average tangible common equity. Tangible book value per common share represents tangible common shareholder's equity divided by common shares outstanding.
 [^7]: Wealth Management fee-based client assets represent assets in accounts where payment is based on a fee calculated on those assets.
 [^8]: Wealth Management fee-based asset flows include net new fee-based assets, net account transfers, dividends, interest, and client fees, excluding institutional cash management.
 [^9]: Net new assets represent client asset inflows less outflows, excluding business combinations/divestitures and fees/commissions.

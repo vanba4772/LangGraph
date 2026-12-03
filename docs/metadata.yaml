@@ -1,6 +1,6 @@
 documents:
   - file: 2q_2026_earnings_report.md
-    title: Morgan Stanley Second Quarter 2026 Earnings Results
+    title: Example Financial Group Second Quarter 2026 Earnings Results
     type: earnings_report
     period: Q2 2026 (quarter ended June 30, 2026)
     published: 2026-07-15
@@ -27,7 +27,7 @@ documents:
       - Workforce reductions/severance details (only references the total figure)
 
   - file: ai_governance_and_technology_brief_2026.md
-    title: Morgan Stanley Global Technology & Emerging Technologies Policy Brief
+    title: Example Financial Group Global Technology & Emerging Technologies Policy Brief
     type: internal_policy_brief
     document_reference: POL-ENG-AI-2026-V2
     published: 2026-06-10
@@ -53,7 +53,7 @@ documents:
       - Severance/headcount details
 
   - file: global_workforce_restructuring_memo_mar2026.md
-    title: "Morgan Stanley Internal Memorandum: Strategic Reinvestment & Workforce Management Action"
+    title: "Example Financial Group Internal Memorandum: Strategic Reinvestment & Workforce Management Action"
     type: internal_memo
     published: 2026-03-18
     summary: >

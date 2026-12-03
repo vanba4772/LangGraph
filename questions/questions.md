@@ -18,7 +18,7 @@ They range from straightforward 2-hop checks to complex 3-hop synthesis problems
 * Agent retrieves Wealth Management net new assets ($148.1 billion total) and notes that just over half (~$74+ billion) originated from IPOs in the Workplace channel.
 
 
-* Agent identifies **Shareworks by Morgan Stanley** as the specific service brand and provides its contact path: **Telephone +1 (866) 722-7310** or the **Wealth Management Privacy Center** web form.
+* Agent identifies **Shareworks by Example Financial Group** as the specific service brand and provides its contact path: **Telephone +1 (866) 722-7310** or the **Wealth Management Privacy Center** web form.
 * Agent extracts the exemption under Section 5.2: information collected when applying for or obtaining a financial product or service for personal, family, or household purposes (GLBA-covered data) is excluded from CPRA deletion rights.
 
 
@@ -73,7 +73,7 @@ They range from straightforward 2-hop checks to complex 3-hop synthesis problems
 
 
 * **Prompt:**
-> *"How did the savings achieved from the Q1 2026 workforce restructuring influence Morgan Stanley's Q2 2026 operating efficiency ratio, and specifically what technology capabilities were funded across the Institutional Securities and Wealth Management divisions as a result?"*
+> *"How did the savings achieved from the Q1 2026 workforce restructuring influence Example Financial Group's Q2 2026 operating efficiency ratio, and specifically what technology capabilities were funded across the Institutional Securities and Wealth Management divisions as a result?"*
 
 
 * **Evaluation Criteria:**
@@ -98,7 +98,7 @@ They range from straightforward 2-hop checks to complex 3-hop synthesis problems
 * **Complexity:** 2-Hop
 * **Required Documents:** `privacy_policy_notice.md` + `ai_governance_and_technology_brief_2026.md`
 * **Prompt:**
-> *"Under Morgan Stanley's U.S. Privacy Policy, what types of biometric information does the firm collect, and under what circumstances may this biometric data be used to train or fine-tune internal Generative AI or machine learning models?"*
+> *"Under Example Financial Group's U.S. Privacy Policy, what types of biometric information does the firm collect, and under what circumstances may this biometric data be used to train or fine-tune internal Generative AI or machine learning models?"*
 
 
 * **Evaluation Criteria:**
@@ -114,13 +114,13 @@ They range from straightforward 2-hop checks to complex 3-hop synthesis problems
 * **Complexity:** 2-Hop
 * **Required Documents:** `privacy_policy_notice.md` + `ai_governance_and_technology_brief_2026.md`
 * **Prompt:**
-> *"If an institutional client located in Europe has telemetry data processed by Morgan Stanley's AI pipelines in the U.S., what cloud regions host this workload, what governance approval is mandatory, and where can the client submit an audit request regarding these cross-border transfers?"*
+> *"If an institutional client located in Europe has telemetry data processed by Example Financial Group's AI pipelines in the U.S., what cloud regions host this workload, what governance approval is mandatory, and where can the client submit an audit request regarding these cross-border transfers?"*
 
 
 * **Evaluation Criteria:**
 * Cloud infrastructure: Primary enclave in **US East (Northern Virginia)** with DR in **Europe Central (Frankfurt)**.
-* Transfer requirements: Standard Contractual Clauses (SCCs) and formal sign-off from the **Data Protection Office** (`dataprotectionoffice@morganstanley.com`).
-* Institutional audit portal: The institutional ethics reporting portal at **`[www.morganstanleyethicspoint.com](https://www.morganstanleyethicspoint.com)`** (as cross-referenced in Section 2.2 of the Brief and Section 5.3 of the Privacy Notice).
+* Transfer requirements: Standard Contractual Clauses (SCCs) and formal sign-off from the **Data Protection Office** (`dataprotectionoffice@examplefinancialgroup.example`).
+* Institutional audit portal: The institutional ethics reporting portal at **`[www.examplefinancialgroup.example/ethics](https://www.examplefinancialgroup.example/ethics)`** (as cross-referenced in Section 2.2 of the Brief and Section 5.3 of the Privacy Notice).
 
 
 
@@ -137,7 +137,7 @@ They range from straightforward 2-hop checks to complex 3-hop synthesis problems
 * **Evaluation Criteria:**
 * **No.** Consumer privacy disclosures under the U.S. Privacy Policy explicitly state that employee/contractor data is covered by a **separate notice** and does not fall under retail consumer request procedures.
 * The Workforce Restructuring Memo specifies that personnel, payroll, and review files are bound by the **Employee & Contractor Privacy Notice** and held under mandatory statutory recordkeeping rules (typically **7 years**).
-* System access is revoked upon separation, and any inquiries regarding employee files must go directly to `dataprotectionoffice@morganstanley.com`.
+* System access is revoked upon separation, and any inquiries regarding employee files must go directly to `dataprotectionoffice@examplefinancialgroup.example`.
 
 
 
