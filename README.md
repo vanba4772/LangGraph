@@ -1,6 +1,6 @@
-# LangGraph Interview Exercise
+# LangGraph Exercise
 
-A small, ready-to-run LangChain and LangGraph starter for a coding interview exercise. The included example is a support-request assistant; candidates can extend the graph with routing, tools, memory, or structured output.
+A small, ready-to-run LangChain and LangGraph document-grounded support assistant.
 
 ## Setup
 
@@ -32,8 +32,28 @@ Run tests (no API key required):
 pytest
 ```
 
-## Exercise
+The graph now includes an orchestrator and four document-specialist subagents:
 
-The starter graph sends the conversation to a chat model and returns its response. A useful interview prompt is to ask the candidate to classify each request as `billing`, `technical`, or `other`, then route it to a specialist node while preserving the conversation state. The fake-model test demonstrates how to test graph behavior without network access or credentials.
+- Earnings specialist
+- Privacy specialist
+- Workforce specialist
+- AI governance specialist
+
+The orchestrator uses the chat model to interpret the question semantically and
+select relevant specialists according to the topics, `good_for_questions`, and
+`not_for_questions` guidance in `docs/metadata.yaml`. It then synthesizes their
+structured JSON results into a final answer. Agent prompts and document scopes
+are in `src/support_assistant/config.py`, agent behavior is in
+`src/support_assistant/agents.py`, and graph wiring is in
+`src/support_assistant/graph.py`.
+
+See [Graph Design and Flow](docs/graph_design.md) for the architecture overview,
+flow diagram, and plain-English descriptions of every node and edge.
+
+## Project overview
+
+The graph keeps an orchestrator fallback for questions outside the supplied
+document domains. The fake-model tests demonstrate graph behavior and specialist
+routing without network access or credentials.
 
 The graph and state live in `src/support_assistant/graph.py`; the command-line entry point is in `src/support_assistant/cli.py`.
